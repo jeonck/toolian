@@ -73,4 +73,5 @@ management and an architecture that scales.
 
 ## Next
 
-When one agent becomes a dozen and you need a control plane → [Paperclip](/docs/ai/paperclip/)
+A fourth answer: run the E2E suite you already have in a quarter the time →
+[Flashwright](/docs/ai/flashwright/)

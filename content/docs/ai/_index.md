@@ -28,6 +28,7 @@ applied to market research, and to trading itself. None of them replace the agen
 change what it starts each task knowing, and what it can do.
 
 The category closes on the question all of that eventually runs into: how do you know the
-output is any good? Three answers — a command-line test matrix that also red-teams your
-app, a pytest suite with model-quality thresholds that fail the build, and self-hosted
-tracing that scores what real users actually got.
+output is any good? Four answers — a command-line test matrix that also red-teams your
+app, a pytest suite with model-quality thresholds that fail the build, self-hosted
+tracing that scores what real users actually got, and a faster way to run the
+end-to-end suite you already have.
