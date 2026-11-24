@@ -119,5 +119,5 @@ forms, dashboards and infographics, it frequently doesn't.
 
 ## Next
 
-With files under control, on to where you write the code →
-[Editors & IDEs](/docs/editor/)
+Once your documents are markdown, this is how an agent searches across all of them →
+[QMD](/docs/files/qmd/)
