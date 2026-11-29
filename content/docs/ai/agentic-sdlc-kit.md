@@ -157,5 +157,6 @@ You can also start mid-pipeline against an existing codebase, or run only
 
 ## Next
 
-The minimalist opposite — two files instead of twelve skills →
-[sdd-app-template](/docs/ai/sdd-app-template/)
+The same shape of idea, aimed one level up at the product decisions around the
+build rather than the build itself →
+[Product Engineering](/docs/ai/product-engineering/)
