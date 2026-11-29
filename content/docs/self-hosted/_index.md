@@ -27,6 +27,7 @@ a nice interface.
 | [OpenMuse](/docs/self-hosted/openmuse/) | A subscription personal-assistant app |
 | [Resume Matcher](/docs/self-hosted/resume-matcher/) | A paid resume-tailoring and ATS-scoring service |
 | [DeepTutor](/docs/self-hosted/deeptutor/) | A subscription AI tutoring platform |
+| [SignuDoc](/docs/self-hosted/signudoc/) | DocuSign, at per-seat pricing |
 
 Several tools elsewhere in this guide are self-hosted too — [Stirling
 PDF](/docs/files/stirling-pdf/) for documents, [Open WebUI](/docs/ai/open-webui/) in front

@@ -124,5 +124,5 @@ every system prompt. Provenance (hub, version, verdict, install time) lands in
 
 ## Next
 
-You've been through every category. To start again, pick another from the
-[overview](/docs/).
+The cloud-account version of self-hosting — your own Vercel, Neon and Resend, not your own box →
+[SignuDoc](/docs/self-hosted/signudoc/)
