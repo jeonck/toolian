@@ -28,7 +28,8 @@ applied to market research, and to trading itself. None of them replace the agen
 change what it starts each task knowing, and what it can do.
 
 The category closes on the question all of that eventually runs into: how do you know the
-output is any good? Four answers — a command-line test matrix that also red-teams your
+output is any good? Five answers — a command-line test matrix that also red-teams your
 app, a pytest suite with model-quality thresholds that fail the build, self-hosted
-tracing that scores what real users actually got, and a faster way to run the
-end-to-end suite you already have.
+tracing that scores what real users actually got, a faster way to run the end-to-end
+suite you already have, and proof that an agent's own performance rewrite didn't
+change what the code does.

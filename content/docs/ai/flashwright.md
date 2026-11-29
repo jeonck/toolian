@@ -98,4 +98,5 @@ Full differences and the migration/codemod path are in
 
 ## Next
 
-When one agent becomes a dozen and you need a control plane → [Paperclip](/docs/ai/paperclip/)
+A fifth: proof that an agent's own performance rewrite didn't change what the code does →
+[fast-anything](/docs/ai/fast-anything/)
