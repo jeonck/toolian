@@ -98,5 +98,5 @@ the phone as the demonstration and the Mac as the supported target, at least at 
 
 ## Next
 
-A model on a port still needs somewhere to talk to it →
-[Open WebUI](/docs/ai/open-webui/)
+The same trick, generalized into a cross-platform engine that tunes itself to your
+chip → [Magnitude](/docs/ai/magnitude/)
