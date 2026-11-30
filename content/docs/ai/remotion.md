@@ -115,4 +115,5 @@ source format your team — or your agent — will actually maintain.
 
 ## Next
 
-An agent is only as useful as what it can reach → [Composio](/docs/ai/composio/)
+The opposite extreme — no web page at all, every frame hand-painted by code →
+[The Last Page](/docs/ai/the-last-page/)
