@@ -113,4 +113,5 @@ a pattern worth noticing by now rather than a coincidence.
 
 ## Next
 
-When one agent becomes a dozen and you need a control plane → [Paperclip](/docs/ai/paperclip/)
+A performance rewrite is one kind of change to check — an ordinary PR is another →
+[Open Code Review](/docs/ai/open-code-review/)
