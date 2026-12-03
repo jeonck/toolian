@@ -66,5 +66,5 @@ themselves.
 
 ## Next
 
-You've been through every category. To start again, pick another from the
-[overview](/docs/).
+Self-hosting the whole app is one route; self-hosting just the shell around a paid
+API is another → [Luna Translator](/docs/self-hosted/luna-translator/)

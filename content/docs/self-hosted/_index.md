@@ -30,6 +30,7 @@ a nice interface.
 | [SignuDoc](/docs/self-hosted/signudoc/) | DocuSign, at per-seat pricing |
 | [Utopia](/docs/self-hosted/utopia/) | An enterprise knowledge-graph-and-decision platform |
 | [Sure](/docs/self-hosted/sure/) | A paid personal-finance app, or one whose company folded |
+| [Luna Translator](/docs/self-hosted/luna-translator/) | The session-management layer around a paid live-translation API |
 
 Several tools elsewhere in this guide are self-hosted too — [Stirling
 PDF](/docs/files/stirling-pdf/) for documents, [Open WebUI](/docs/ai/open-webui/) in front
