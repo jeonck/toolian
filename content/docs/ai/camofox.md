@@ -104,5 +104,5 @@ the judgement about where to put them to you.
 
 ## Next
 
-The same skills-and-agents pattern, pointed at markets →
-[Vibe-Trading](/docs/ai/vibe-trading/)
+The same skills-and-agents pattern, pointed at customers instead of code →
+[Nemotron-Personas-Korea](/docs/ai/nemotron-personas-korea/)
