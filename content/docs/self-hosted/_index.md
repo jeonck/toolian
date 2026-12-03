@@ -28,6 +28,7 @@ a nice interface.
 | [Resume Matcher](/docs/self-hosted/resume-matcher/) | A paid resume-tailoring and ATS-scoring service |
 | [DeepTutor](/docs/self-hosted/deeptutor/) | A subscription AI tutoring platform |
 | [SignuDoc](/docs/self-hosted/signudoc/) | DocuSign, at per-seat pricing |
+| [Utopia](/docs/self-hosted/utopia/) | An enterprise knowledge-graph-and-decision platform |
 
 Several tools elsewhere in this guide are self-hosted too — [Stirling
 PDF](/docs/files/stirling-pdf/) for documents, [Open WebUI](/docs/ai/open-webui/) in front

@@ -106,5 +106,5 @@ orders — kept as evidence you fully own, this is the swap.
 
 ## Next
 
-You've been through every category. To start again, pick another from the
-[overview](/docs/).
+The subscription-replacing end of this category — a bitemporal knowledge graph
+instead of an enterprise decision platform → [Utopia](/docs/self-hosted/utopia/)
