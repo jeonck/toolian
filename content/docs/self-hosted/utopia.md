@@ -89,5 +89,5 @@ box in this category.
 
 ## Next
 
-You've been through every category. To start again, pick another from the
-[overview](/docs/).
+The subscription this category usually replaces is personal, not enterprise — a
+budgeting app whose company already shut down once → [Sure](/docs/self-hosted/sure/)
