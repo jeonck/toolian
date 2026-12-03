@@ -63,4 +63,5 @@ leaves the machine.
 
 ## Next
 
-A model on a port still needs somewhere to talk to it → [Open WebUI](/docs/ai/open-webui/)
+A model worth naming specifically, for how far quantization can go without giving
+up agentic coding → [Ternary Bonsai 2.5 27B](/docs/ai/ternary-bonsai/)
