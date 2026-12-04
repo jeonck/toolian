@@ -115,5 +115,5 @@ by hand, you know what an afternoon here is worth.
 
 ## Next
 
-When both devices are already on the same network, there's a shorter path →
-[LocalSend](/docs/network/localsend/)
+The same NAT-traversal problem, solved per call instead of persistently →
+[tgcalls](/docs/network/tgcalls/)

@@ -12,5 +12,6 @@ API work is a loop: construct the request precisely, read the response fast, rep
 This category starts with `curl`, which exists on every machine you will ever SSH into,
 moves to the friendlier HTTPie, covers request collections you can share with a team,
 covers opening `localhost` to the internet for webhook testing, and ends with a private
-network that lets your machines reach each other wherever they are — plus the short path
-for when they're already side by side.
+network that lets your machines reach each other wherever they are — the same
+NAT-traversal problem a real-time voice/video call has to solve per call, instead of
+once — plus the short path for when they're already side by side.
