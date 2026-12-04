@@ -13,7 +13,7 @@ and absorbing repetitive work**. The first pages cover genuinely different appro
 terminal agent, inline completion, an AI-native editor, a spec-driven one, running a
 model locally, a thread of three on running a model far larger than your RAM, one
 specific model small enough to skip that trick entirely, an ad-funded agent that
-costs nothing, and three mission controls for driving several agents at once —
+costs nothing, and four mission controls for driving several agents at once —
 along with the situations each one suits, and what each one does with your code.
 
 The pages after them are the layer that has grown up around those agents: three ways to

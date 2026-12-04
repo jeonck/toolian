@@ -88,5 +88,5 @@ anything that matters.
 
 ## Next
 
-Whichever agents you run, they work better with a map of the repository →
-[Graft](/docs/ai/graft/)
+A fourth shape for the same problem — agents as contacts in a chat app →
+[OpenMausBot](/docs/ai/openmausbot/)
