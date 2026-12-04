@@ -81,4 +81,5 @@ what's standing between you and shipping.
 
 ## Next
 
-An agent that can act still needs to know things → [Exa](/docs/ai/exa/)
+Sometimes the agent needs to run code it just wrote, not call an API →
+[quickjs-ng](/docs/ai/quickjs-ng/)
