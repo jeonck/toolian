@@ -69,5 +69,6 @@ up to 30 days and revoked at any point.
 
 ## Next
 
-You've been through every category. To start again, pick another from the
-[overview](/docs/).
+The thing you actually self-host most often in this category isn't exotic — it's
+getting into a machine you aren't sitting in front of →
+[RustDesk](/docs/self-hosted/rustdesk/)
