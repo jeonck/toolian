@@ -100,5 +100,6 @@ offline, or you want an agent to make audio unattended.
 
 ## Next
 
-A heavier open-weight model built for scripted, multi-character scenes →
-[Fish Audio Drama 3](/docs/ai-media/drama-3/)
+The same local-first premise narrowed to one job — cloning your own voice as
+closely as possible, with a training stage this skips →
+[Mimvox](/docs/ai-media/mimvox/)
