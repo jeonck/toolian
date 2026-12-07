@@ -123,5 +123,6 @@ your project wants something else.
 
 ## Next
 
-Those are other people's expertise packaged. Now package your own →
-[book-to-skill](/docs/ai/book-to-skill/)
+Taste for code an agent writes by hand is one approach — skipping the hand-writing
+and rendering straight from a prompt is another →
+[OpenUI](/docs/ai/openui/)
