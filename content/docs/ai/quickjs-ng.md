@@ -66,4 +66,5 @@ C scaffolding to embed QuickJS and that bytecode directly in your own applicatio
 
 ## Next
 
-An agent that can act still needs to know things → [Exa](/docs/ai/exa/)
+A sandbox for running code is one substrate; a filesystem view of an MCP server is
+another → [mcpfs](/docs/ai/mcpfs/)
