@@ -94,5 +94,5 @@ page.
 
 ## Next
 
-With the desktop sorted, on to writing things down →
-[Docs & Notes](/docs/writing/)
+One more bridge, this time to the phone in your pocket →
+[scrcpy](/docs/linux-desktop/scrcpy/)

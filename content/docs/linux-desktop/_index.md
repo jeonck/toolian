@@ -20,11 +20,14 @@ each part is replaceable.
 | [Zen Browser](/docs/linux-desktop/zen-browser/) | Forty horizontal tabs you can no longer read |
 | [Webapp Manager](/docs/linux-desktop/webapp-manager/) | The tools you use all day living inside a browser tab |
 | [Zathura](/docs/linux-desktop/zathura/) | Reading a PDF with your hand on the mouse |
+| [scrcpy](/docs/linux-desktop/scrcpy/) | Reaching for your phone to do something your keyboard could |
 
-The thread running through all three is the same one behind
+The thread running through the first three is the same one behind
 [tmux](/docs/terminal/tmux/) and [fzf](/docs/terminal/fzf/): **stop hunting, start
 addressing.** A workspace you switch to, an app you Alt-Tab to, a page you jump to by
 keystroke — each removes a small search you were performing dozens of times a day.
+scrcpy extends that same instinct past the edge of the desktop itself, to the device
+in your pocket that KDE Connect only half-reaches.
 
 ## Also worth a look
 

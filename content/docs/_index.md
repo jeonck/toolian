@@ -33,7 +33,7 @@ reference; it's the minimum you need to get a tool into your hands.
 9. [Observability & Reliability](/docs/observability/) — Prometheus, Grafana, Loki, OpenTelemetry, k6, chaos, cost
 10. [Security](/docs/security/) — Semgrep, gitleaks, Sigstore, ZAP, Wazuh
 11. [Automation & Shortcuts](/docs/automation/) — Raycast, PowerToys, Make, schedulers, n8n, Flowise, Ddalkkak Threads Factory, OpenWorker
-12. [Linux Desktop](/docs/linux-desktop/) — Zen Browser, Webapp Manager, Zathura
+12. [Linux Desktop](/docs/linux-desktop/) — Zen Browser, Webapp Manager, Zathura, scrcpy
 13. [Docs & Notes](/docs/writing/) — Obsidian, Joplin, Markdown, Mermaid, Excalidraw, GenOffice, BatiOffice, imnotai
 14. [Vibe Coding Infra](/docs/vibe-infra/) — Railway, Fly.io, Vercel, Workers, Neon, Supabase, Upstash, R2, Clerk, Resend, Inngest, search, PostHog, payments
 15. [AI Media Tools](/docs/ai-media/) — Raphael, Krea, Magnific, Clipdrop, ElevenLabs, Gemini TTS, OmniVoice, OpenWhispr, Drift, Google Flow, best-in-class and open-weight snapshots
