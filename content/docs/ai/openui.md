@@ -60,5 +60,6 @@ before setting up API keys.
 
 ## Next
 
-Those are other people's expertise packaged. Now package your own →
-[book-to-skill](/docs/ai/book-to-skill/)
+A far more opinionated, single-purpose skill — scroll-driven parallax microsites
+built around a model feature that only just shipped →
+[nano-banana-parallax](/docs/ai/nano-banana-parallax/)
