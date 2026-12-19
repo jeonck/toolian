@@ -78,5 +78,6 @@ you can mark comments fixed or ignored and work through the list.
 
 ## Next
 
-When one agent becomes a dozen and you need a control plane →
-[Paperclip](/docs/ai/paperclip/)
+A far more extreme answer to the same question — don't review the code, prove it
+correct all the way to the executable bytes →
+[Rattle](/docs/ai/rattle/)
