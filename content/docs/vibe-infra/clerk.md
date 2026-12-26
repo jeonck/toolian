@@ -91,4 +91,5 @@ product.
 
 ## Next
 
-Every app has to send email eventually → [Resend](/docs/vibe-infra/resend/)
+Auth covers who's signed in. Most of what you need from strangers isn't →
+[Tally](/docs/vibe-infra/tally/)

@@ -87,4 +87,5 @@ different questions, three tools, and only the last one changes what you build n
 
 ## Next
 
-To know which link brought them in the first place → [Dub](/docs/vibe-infra/dub/)
+The stripped-down, cookieless version of the same question →
+[Umami](/docs/vibe-infra/umami/)

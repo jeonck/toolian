@@ -14,13 +14,14 @@ sprint of its own; today every piece has a free tier good enough to launch on, a
 person can wire the whole stack together in an afternoon.
 
 This category is one page per slot in that stack, in the order you'll actually need
-them: deploy first, then data, then the services around it, then payments. Every page
-states what the free tier really covers and the first bill you'll meet when you outgrow
-it — "free" is a starting allowance, not a promise, and it's cheaper to know the ceiling
-before your launch day traffic finds it for you.
+them: a domain first, then deploy, then data, then the services around it, then
+payments. Every page states what the free tier really covers and the first bill you'll
+meet when you outgrow it — "free" is a starting allowance, not a promise, and it's
+cheaper to know the ceiling before your launch day traffic finds it for you.
 
 | Slot | Pick | Free tier in one line |
 |---|---|---|
+| Domain registration | [Porkbun](/docs/vibe-infra/porkbun/) | WHOIS privacy, SSL, DNS, and email forwarding bundled free with every domain |
 | Backend + frontend hosting | [Railway](/docs/vibe-infra/railway/) | $5 trial credit, then $1/month — plus `ssh railway.new` for a 60-minute VM with no account |
 | Multi-region containers | [Fly.io](/docs/vibe-infra/fly-io/) | None — pay-as-you-go from about $2/month |
 | Frontend-only hosting | [Vercel](/docs/vibe-infra/vercel/) | 100 GB bandwidth, non-commercial projects only |
@@ -32,10 +33,12 @@ before your launch day traffic finds it for you.
 | Cache and rate limiting | [Upstash](/docs/vibe-infra/upstash/) | 256 MB, 500K commands/month |
 | File storage | [Cloudflare R2](/docs/vibe-infra/cloudflare-r2/) | 10 GB, and zero egress fees at any size |
 | Authentication | [Clerk](/docs/vibe-infra/clerk/) | Tens of thousands of users, billed as retained users |
+| Forms | [Tally](/docs/vibe-infra/tally/) | Unlimited forms and submissions within fair-use limits |
 | Email | [Resend](/docs/vibe-infra/resend/) | 3,000/month, 100/day |
 | Background jobs and cron | [Inngest](/docs/vibe-infra/inngest/) | Free indefinitely at side-project volume |
 | Search | [Meilisearch](/docs/vibe-infra/meilisearch/) | Free to self-host; paid cloud |
 | Product analytics and flags | [PostHog](/docs/vibe-infra/posthog/) | 1M events/month, plus replay and flag allowances |
+| Cookieless web analytics | [Umami](/docs/vibe-infra/umami/) | 100K events/month, 1 site, self-host for free and unlimited |
 | Links and attribution | [Dub](/docs/vibe-infra/dub/) | 1,000 tracked events/month free, no card; Partners needs $90/mo |
 | Error monitoring | [Sentry](/docs/vibe-infra/sentry/) | 5,000 errors/month, 1 user |
 | Real-time voice agents | [LiveKit](/docs/vibe-infra/livekit/) | 1,000 agent minutes/month; BAA is Enterprise-only |
